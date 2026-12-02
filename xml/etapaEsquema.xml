@@ -46,16 +46,16 @@
     </referencias>
     
     <galeriaFotos>
-        <fotografia>../multimedia/alcaraz.jpg</fotografia>
-        <fotografia>../multimedia/elche-de-la-sierra.jpg</fotografia>
+        <fotografia>multimedia/alcaraz.jpg</fotografia>
+        <fotografia>multimedia/elche-de-la-sierra.jpg</fotografia>
     </galeriaFotos>
 
     <galeriaVideos>
-        <video>../multimedia/final-etapa.mp4</video>
+        <video>multimedia/final-etapa.mp4</video>
     </galeriaVideos>
 
     <galeriaSonidos>
-        <sonido>../multimedia/final-etapa.mp3</sonido>
+        <sonido>multimedia/final-etapa.mp3</sonido>
     </galeriaSonidos>
 
     <hitos>
