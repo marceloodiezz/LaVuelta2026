@@ -38,6 +38,7 @@ section:has(video) {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
+    row-gap: 1rem;
 }
 
 /* Especificidad: 003 */
@@ -60,7 +61,7 @@ body {
     display: grid;
     grid-template-areas:
         "cabecera"
-        "buscador"
+        "herramientas"
         "migas"
         "contenido"
         "pie";
@@ -88,12 +89,19 @@ header > button {
     display: none;
 }
 
-/* Especificidad: 001 */
-search {
-    grid-area: buscador;
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
     justify-self: end;
+    align-items: center;
+    gap: 1em;
     padding: 0.5em;
     margin: 1em;
+}
+
+/* Especificidad: 001 */
+search {
     border: 1px solid;
 }
 
@@ -171,8 +179,8 @@ form > fieldset > button {
         grid-template-columns: repeat(2, 1fr); /* ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
     }
 
-    /* Especificidad: 001 */
-    header {
+    /* Especificidad: 001, 002 */
+    header, div:has(search) {
         flex-direction: column;
     }
 

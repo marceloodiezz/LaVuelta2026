@@ -13,7 +13,7 @@
 
     <link rel="icon" href="multimedia/favicon.ico" />
 
-    <!--Enlace a las hojas de estilo-->
+    <!-- Enlace a las hojas de estilo -->
     <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
     <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
 
@@ -40,19 +40,28 @@
             <a href="equipo.html" title="Información sobre el equipo">Equipo</a>
             <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
             <a href="meteorologia.html" title="Información sobre la meteorología">Meteorología</a>
-            <a href="clasificaciones.html" title="Clasificaciones de LaVuelta2026">Clasificaciones</a>
+            <a href="clasificaciones.php" title="Clasificaciones de LaVuelta2026">Clasificaciones</a>
             <a href="juegos.html" title="Juegos de LaVuelta2026">Juegos</a>
             <a href="ayuda.html" title="Ayuda de LaVuelta2026" aria-current="page">Ayuda</a>
         </nav>
     </header>
 
-    <!-- Buscador -->
-    <search aria-label="Buscador">
-        <label for="busqueda">
-            <img width="16" height="16" src="multimedia/buscador.png" alt="icono lupa" />
-        </label>
-        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
-    </search>
+    <!-- Herramientas -->
+    <div>
+        <!-- Buscador -->
+        <search aria-label="Buscador">
+            <label for="busqueda">
+                <img width="16" height="16" src="multimedia/buscador.png" alt="icono lupa" />
+            </label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
+        </search>
+
+        <!-- Zona de administración -->
+        <a href="php/admin.php" title="Acceder a la zona de administración">
+            <img src="multimedia/admin.png" alt="icono admin" width="16" height="16" />
+            Admin
+        </a>
+    </div>
 
     <nav aria-label="migas">
         <ol>
@@ -104,7 +113,7 @@
         <section>
             <h3>Clasificaciones</h3>
             <p>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+                Esta sección permite consultar las clasificaciones oficiales de La Vuelta 2026 hasta la última etapa cargada en la base de datos. Se muestra la clasificación individual de la etapa, la clasificación general individual y la clasificación general por equipos. La clasificación general individual considera las bonificaciones y penalizaciones de los corredores, mientras que la clasificación general por equipos se calcula sumando los tres mejores tiempos de cada equipo en cada etapa.
             </p>
         </section>
 

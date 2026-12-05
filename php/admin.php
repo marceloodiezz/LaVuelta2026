@@ -1,86 +1,98 @@
-
 <?php
-//Declarar el uso estricto de tipos
+// Declarar el uso estricto de tipos
 declare(strict_types=1);
-//Cargar controladorClasificaciones.php
+
+// Cargar controladorAdmin.php
 require_once 'controladorAdmin.php';
-//Crear instancia de la clase ControladorClasificaciones
+
+// Crear instancia de la clase ControladorAdmin
 $controlador = new ControladorAdmin();
-//Invocar al metodo para obtener el contenido completo que se incorpora a <main> de Clasificaciones
+
+// Invocar al metodo para obtener el contenido completo que se incorpora a <main> de Administración
 $contenidoMain = $controlador->obtenerContenidoMain();
 ?>
 
 <!DOCTYPE HTML>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
+    <meta charset="UTF-8" />
     <title>LaVuelta2026: Administración</title>
 
-    <!-- AÑADIR 
-          metadatos author y description del proyecto 
-    <meta name="author" content="AÑADIR REALES">
-    <meta name="description" content="AÑADIR METADATOS REALES"> -->
+    <meta name="author" content="Marcelo Díez Domínguez" />
+    <meta name="description" content="Documento admin.php del proyecto LaVuelta2026" />
     
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <!-- COMPROBAR 
-          ENLACES -->
-    <link rel="icon" href="../multimedia/favicon.ico">
-    <link rel="stylesheet" type="text/css" href="../estilo/estilo.css">
-    <link rel="stylesheet" type="text/css" href="../estilo/layout.css">
+    <link rel="icon" href="../multimedia/favicon.ico" />
 
-    <script src="../js/buscador.js" defer></script>
+    <!-- Enlace a las hojas de estilo -->
+    <link rel="stylesheet" type="text/css" href="../estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="../estilo/layout.css" />
+
+    <!-- Enlace al archivo JavaScript menu.js -->
     <script src="../js/menu.js" defer></script>
+
+    <!-- Enlace al archivo JavaScript buscador.js -->
+    <script src="../js/buscador.js" defer></script>
+
 </head>
 
 <body>
 
 <header>
-    
-     <!-- COPIAR EL HEADER DEL PROYECTO 
+    <!-- Cabecera de la página -->
+    <h1><a href="../index.html">LaVuelta2026</a></h1>
 
-      ACTUALIZAR LOS ENLACES TENIENDO EN CUENTA LA UBICACIÓN DE admin.php
-        href="../index.html" -- Inicio 
-        href="../ciclista.html" -- Ciclista
-        href="../equipo.html"  -- Equipo
-        href="../etapa.html" -- Etapa
-        href="../meteorologia.html" -- Meteorología
-        href="../clasificaciones.php" -- Clasificaciones
-        href="../juegos.html" -- Juegos
-        href="../ayuda.html" -- Ayuda
-      
-      -->
-    
+    <!-- Botón del menú para dispositivos móviles -->
+    <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+
+    <!-- Menú de navegación -->
+    <nav>
+        <a href="../index.html" title="Página de inicio del proyecto LaVuelta2026">Inicio</a>
+        <a href="../ciclista.html" title="Información sobre el ciclista">Ciclista</a>
+        <a href="../equipo.html" title="Información sobre el equipo">Equipo</a>
+        <a href="../etapa.html" title="Información sobre la etapa">Etapa</a>
+        <a href="../meteorologia.html" title="Información sobre la meteorología">Meteorología</a>
+        <a href="../clasificaciones.php" title="Clasificaciones de LaVuelta2026">Clasificaciones</a>
+        <a href="../juegos.html" title="Juegos de LaVuelta2026">Juegos</a>
+        <a href="../ayuda.html" title="Ayuda de LaVuelta2026">Ayuda</a>
+    </nav>
 </header>
 
-<nav aria-label="migas">
-    <!-- COPIAR LAS MIGAS DEL PROYECTO 
-     
-    ACTUALIZAR EL ENLACE A LA PÁGINA PRINCIPAL 
-        href="../index.html" 
-    AÑADIR "Admin"         
-    -->
-    
-
-</nav>
+<!-- Herramientas -->
 <div>
-    <!--AÑADIR el contenedor anónimo Herramientas
-    que contiene Buscador y Admin 
-    
-    AJUSTAR la ruta de los enlaces  
-    INCORPORAR aria-current="page" en el enlace Admin-->
+    <!-- Buscador -->
+    <search aria-label="Buscador">
+        <label for="busqueda">
+            <img width="16" height="16" src="../multimedia/buscador.png" alt="icono lupa" />
+        </label>
+        <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar..." />
+    </search>
 
+    <!-- Zona de administración -->
+    <a href="admin.php" title="Acceder a la zona de administración" aria-current="page">
+        <img src="../multimedia/admin.png" alt="icono admin" width="16" height="16" />
+        Admin
+    </a>
 </div>
 
+<nav aria-label="migas">
+    <ol>
+        <li><a href="../index.html" title="Página de Inicio">Inicio</a> &raquo;</li>
+        <li>Admin</li>
+    </ol>
+</nav>
+
 <main>
-    <!--Muestra el resultado obtenido de la invocación del método obtenerContenidoMain() de la Clase ControladorClasificaciones-->
-    
+    <?= $contenidoMain ?>
 </main>
 
 <footer>
-    <!-- COPIAR EL FOOTER DEL PROYECTO 
-    
-    -->   
+    <p>Marcelo Díez Domínguez</p>
+
+    <address>
+        <a href="mailto:UO293820@uniovi.es">UO293820@uniovi.es</a>
+    </address>
 </footer>
 
 </body>
