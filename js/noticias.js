@@ -90,5 +90,5 @@ class Noticias {
 
 }
 
-const noticias = new Noticias('"Burgos BH" | "La Vuelta 2026"');
+const noticias = new Noticias('"Burgos BH" | "La Vuelta 2026" | "Ciclismo"');
 noticias.buscar();
