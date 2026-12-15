@@ -46,7 +46,7 @@ header, footer {
 
 /* Especificidad: 002, 002 */
 header a, footer a {
-    color: var(--color-secundario); /* ADVERTENCIA: fondo rojo visible de header y footer --color-principal */
+    color: var(--color-secundario); /* ADVERTENCIA: color de fondo visible de header y footer --color-principal */
     text-decoration-line: none;
 }
 
@@ -57,7 +57,7 @@ header nav a[aria-current="page"] {
 
 /* Especificidad: 001, 001, 001 */
 h2, h3, h4 {
-    color: var(--color-principal); /* ADVERTENCIA: fondo blanco visible de body --color-blanco */
+    color: var(--color-principal); /* ADVERTENCIA: color de fondo visible de body --color-blanco */
 }
 
 /* Especificidad: 012 */
