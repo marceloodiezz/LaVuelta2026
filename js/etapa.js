@@ -206,6 +206,15 @@ class Etapa {
 
         seccion.appendChild(listaEquipos);
 
+        const parrafo = document.createElement("p");
+        const enlace = document.createElement("a");
+
+        enlace.href = "clasificaciones.php";
+        enlace.textContent = "Consultar las clasificaciones completas";
+
+        parrafo.appendChild(enlace);
+        seccion.appendChild(parrafo);
+
         document.querySelector("main > section").insertAdjacentElement(
             "afterend", seccion
         );
