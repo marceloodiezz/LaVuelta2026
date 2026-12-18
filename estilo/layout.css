@@ -114,6 +114,13 @@ body > nav[aria-label="migas"] {
 main {
     grid-area: contenido;
     padding: 1em;
+    min-width: 0;
+}
+
+/* Especificidad: 002 */
+main pre {
+    overflow-x: auto;
+    max-width: 100%;
 }
 
 /* Especificidad: 001 */
